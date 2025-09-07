@@ -1,0 +1,109 @@
+# **Build a Next-Gen Multi-Model AI Chatbot Web App**
+
+The goal of this hackathon is to **design and develop a fully-featured, multi-modal AI-powered chatbot application** that leverages the capabilities of **Gemini API, OpenAI, Groq, and other leading AI models**—all accessible through a **streamlined Streamlit frontend**.
+
+This is an **applied problem statement**—your challenge is to **blend state-of-the-art language and vision AI APIs** into a single, smooth user experience, using modern Python web tools.
+
+You are free to **draw inspiration from real-world platforms** (like ChatGPT, Gemini, Copilot), but you must build **original features, UI, and logic**—no clones or replicas!
+
+---
+
+## **Tech Stack Suggestions:**
+
+While you may use any stack, the recommended approach is:
+
+- **Frontend:** Streamlit *(for rapid prototyping and AI UIs)*
+- **AI APIs:** Gemini, OpenAI, Groq (use at least 3 models; for both text and image generation)
+- **Extra:** Python speech-to-text library for voice input, error handling, and image Q&A
+
+---
+
+## **Hackathon Details:**
+
+- This is an **individual project challenge**.
+- You will have **4 days** to complete and submit your solution.
+    - 🕗 **Start Time**: 30th August 2025, 10:00 AM
+    - ⏳ **End Time**: 7th September 2025, 11:59 PM
+
+---
+
+## **Problem Statement & Must-Have Features**
+
+### **Your Task:**
+
+**Build a multi-modal chatbot app in Streamlit** that allows users to:
+
+1. **Choose between at least 3 different AI models** (OpenAI, Gemini, Groq, etc.) for both text and image generation.
+2. **Generate text answers** to typed prompts, with responses from the currently selected model.
+3. **Generate images from descriptive prompts**, using the selected image-generation model.
+4. **Upload an image and ask questions about it** (visual Q&A, e.g., “What’s in this picture?”).
+5. **Speak to the chatbot**: Accept **voice prompts** as input (in addition to typing) and transcribe them for model response.
+6. **Handle all exceptions gracefully**: Show friendly, clear error messages if anything goes wrong.
+7. **Show visual loading indicators** whenever the app is working on a response (for text, image, upload, or speech).
+8. **Use Streamlit as the frontend** for all interactions.
+9. **Create an intuitive, visually pleasing UI** that mimics modern AI chat interfaces.
+
+> Bonus Features (Optional, for extra points):
+> 
+> - Maintain session chat history and allow switching models mid-conversation.
+> - Support multi-language text and voice prompts.
+> - Allow users to download the chat log and generated images.
+> - Theme toggle (light/dark mode).
+
+---
+
+## **Rules:**
+
+1. All work must be completed during the hackathon window.
+2. You must **start from scratch—no existing projects allowed**.
+3. All code should be your own; use of open-source libraries and APIs is encouraged but must be credited.
+4. The UI must be built in Streamlit; backend logic can be any Pythonic approach.
+5. No plagiarism or direct cloning of existing AI apps.
+6. Your submission must include:
+    - A **public GitHub repo** with your code, README, and instructions.
+    - A **demo video** (3–5 mins) showing all key features.
+    - (Optional but recommended) A **live demo link** (e.g., Streamlit Cloud).
+7. You may use any API keys, but **never share your secrets publicly**.
+8. All third-party resources must be clearly acknowledged in your README.
+9. Only work completed during the hackathon will be judged.
+10. Judges' decision is final.
+
+---
+
+## **📤 Submission Guidelines:**
+
+1. **🗓 Submission Deadline:**
+    
+    Submit by 7th September 2025, 11:59 PM (no late entries).
+    
+2. **📄 Submission Form:**
+    
+    Fill out the https://forms.gle/mJT97kZWStLFnJaMA with all required info.
+    
+3. **📦 What to Submit:**
+    - **GitHub Repository:**
+        - Complete, well-commented code with clear documentation.
+        - Make sure to keep repo as public
+    - **Demo Video:**
+        - 3–5 minute screen-recorded walkthrough covering all features of your application
+    - **Live deployed link:**
+        - Deploy your app in Streamlit and submit deployed link.
+
+---
+
+## **Judging Criteria:**
+
+- **🧠 Originality:** Is the app concept and implementation unique?
+- **⚙️ Functionality:** Do all features (model switch, text/image/voice Q&A) work as described?
+- **🎨 UX/UI:** Is the interface intuitive, visually appealing, and responsive?
+- **🔗 Integration:** Are multiple models and features well integrated?
+- **🛡️ Robustness:** How well does the app handle edge cases, errors, and failures?
+- **💡 Bonus:** Are there extra features (multi-language, chat history, downloadable logs, etc.)?
+
+---
+
+## **Need Help?**
+
+If you’re stuck or run into issues,
+
+📩 **Reach out on Slack! Help is always available.**

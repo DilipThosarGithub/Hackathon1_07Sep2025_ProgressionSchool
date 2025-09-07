@@ -1,0 +1,14 @@
+1. connect to LLM AI
+	1a: OpenAI gpt-4o
+	1b: Gemini 
+	1c: choose current active LLM (starts with OpenAI gpt-4o)
+2. Simple text chatbot: 
+	2a: response text
+	2b: response image
+	2c: upload an image and answer queries about it
+	2d: Switch your text language
+	2e: Switch AI text (response) language
+	2f: switch your input mode (audio or text)
+	2g: switch expected output mode (audio or text)
+3. Chat history: 
+	Download chat history including images
